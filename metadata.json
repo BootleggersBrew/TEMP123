@@ -1,0 +1,6 @@
+{
+  "name": "Poundcake",
+  "description": "Poundcake: Real-time Fender Mustang Micro Plus USB-C audio octave shifter controlled by GPS speed, with an editable speed-to-octave curve and dual live frequency spectrum analyzers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

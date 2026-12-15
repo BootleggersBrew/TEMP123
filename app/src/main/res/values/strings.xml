@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Poundcake</string>
+
+    <!-- Tabs & Navigation -->
+    <string name="nav_analyzers">Analyzers</string>
+    <string name="nav_curve">Speed Curve</string>
+    <string name="nav_rig">FX &amp; Setup</string>
+
+    <!-- Engine & Status -->
+    <string name="engine_start">Start DSP</string>
+    <string name="engine_stop">Stop DSP</string>
+    <string name="usb_connected_label">USB-C Audio Ready</string>
+    <string name="usb_waiting_label">Connect Fender Mustang Micro Plus via USB-C</string>
+    <string name="fallback_mic_label">Built-in Mic Fallback</string>
+
+    <!-- Permissions -->
+    <string name="perm_audio_title">Audio Input Permission</string>
+    <string name="perm_audio_desc">Required to read the USB-C audio stream from your Fender Mustang Micro Plus and run real-time FFT spectrum analysis.</string>
+    <string name="perm_location_title">GPS Speed Permission</string>
+    <string name="perm_location_desc">Required to observe vehicle speed via GPS location services and modulate octave shift in real time.</string>
+    <string name="grant_permissions">Grant Permissions</string>
+
+    <!-- Spectrum Analyzers -->
+    <string name="source_spectrum_title">SOURCE AUDIO · MUSTANG USB-C</string>
+    <string name="resultant_spectrum_title">RESULTANT AUDIO · OCTAVE SHIFTED</string>
+    <string name="peak_hold">Peak Hold</string>
+    <string name="clear_peaks">Reset Peaks</string>
+    <string name="mode_line">Trace</string>
+    <string name="mode_bars">Bars</string>
+    <string name="mode_hybrid">Both</string>
+    <string name="range_full">20Hz–20kHz</string>
+    <string name="range_guitar">60Hz–5kHz</string>
+    <string name="a_weighting_label">A-WT</string>
+    <string name="a_weighting_desc">Apply IEC A-weighting to both spectrum analyzers</string>
+
+    <!-- Speed Curve Table -->
+    <string name="curve_title">Speed-to-Octave Transfer Curve</string>
+    <string name="table_title">Editable Mapping Table</string>
+    <string name="col_speed">Speed (%1$s)</string>
+    <string name="col_octave">Octave (Y)</string>
+    <string name="col_volume">Volume (Z)</string>
+    <string name="col_ratio">Pitch Ratio</string>
+    <string name="add_point">Add Point</string>
+    <string name="edit_point">Edit Breakpoint</string>
+    <string name="delete_point">Delete Breakpoint</string>
+    <string name="bench_mode_banner">BENCH TEST MODE — MANUAL SPEED OVERRIDE ACTIVE</string>
+</resources>
